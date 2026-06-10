@@ -1,0 +1,48 @@
+{"timestamp": "2026-06-10T00:02:11.044478", "text": "Scene observed \u2014 no objects detected."}
+{"timestamp": "2026-06-10T00:02:28.084248", "text": "Person #1 on the center | Alert: Running"}
+{"timestamp": "2026-06-10T00:21:31.360221", "text": "Person #1 on the center"}
+{"timestamp": "2026-06-10T00:22:08.345435", "text": "Person #1 on the center | a cell phone on the left"}
+{"timestamp": "2026-06-10T00:22:28.347178", "text": "Person #1 on the center; Person #17 on the right side | 3 cell phones on the left, a bed on the center"}
+{"timestamp": "2026-06-10T00:22:48.372458", "text": "Person #1 on the center | a cell phone on the left, a remote on the right"}
+{"timestamp": "2026-06-10T00:23:08.295231", "text": "Person #1 on the center | a cat on the right, a cell phone on the left"}
+{"timestamp": "2026-06-10T11:36:05.012897", "text": "Scene observed \u2014 no objects detected."}
+{"timestamp": "2026-06-10T11:36:22.078028", "text": "Person #2 on the center | a chair on the right, a mouse on the left, a bed on the center"}
+{"timestamp": "2026-06-10T11:40:38.038177", "text": "Person #1 on the center | a chair on the right, a mouse on the left"}
+{"timestamp": "2026-06-10T11:40:44.072111", "text": "Cannot connect to Ollama. Make sure it is running on localhost:11434."}
+{"timestamp": "2026-06-10T15:13:34.940706", "text": "Person #1 on the center"}
+{"timestamp": "2026-06-10T15:23:15.050874", "text": "Person #1 on the center"}
+{"timestamp": "2026-06-10T15:25:14.269364", "text": "Scene observed \u2014 no objects detected."}
+{"timestamp": "2026-06-10T15:25:31.316261", "text": "Person #1 on the center"}
+{"timestamp": "2026-06-10T15:28:06.988184", "text": "Person #1 on the center"}
+{"timestamp": "2026-06-10T15:28:24.045417", "text": "Person #1 on the center | a cup on the left"}
+{"timestamp": "2026-06-10T15:31:25.265612", "text": "[fallback] Person #1 on the center"}
+{"timestamp": "2026-06-10T15:35:21.763738", "text": "[fallback] Person #1 on the center"}
+{"timestamp": "2026-06-10T15:54:27.969146", "text": "Person #1 on the center"}
+{"timestamp": "2026-06-10T15:57:36.271675", "text": "Person #1 on the center"}
+{"timestamp": "2026-06-10T15:58:13.270813", "text": "Person #4 on the center; Person #5 on the left side; Person #8 on the center | 2 teddy bears on the left"}
+{"timestamp": "2026-06-10T15:58:33.319565", "text": "Person #4 on the center"}
+{"timestamp": "2026-06-10T21:53:07.928593", "text": "Person #1 on the center"}
+{"timestamp": "2026-06-10T21:53:48.055866", "text": "Person #1 on the right side"}
+{"timestamp": "2026-06-10T21:54:08.165092", "text": "Person #1 on the center | 2 chairs on the center, a suitcase on the center"}
+{"timestamp": "2026-06-10T21:54:28.257342", "text": "Person #1 on the right side | 2 chairs on the center, a suitcase on the center, a bed on the center"}
+{"timestamp": "2026-06-10T21:54:48.141710", "text": "Person #1 on the right side | 3 chairs on the center, a suitcase on the center, a car on the right"}
+{"timestamp": "2026-06-10T21:55:08.120116", "text": "Person #1 on the center; Person #41 on the center | 2 chairs on the center, a suitcase on the center"}
+{"timestamp": "2026-06-10T21:55:27.981107", "text": "Person #1 on the center | a chair on the center, a suitcase on the center, a car on the center"}
+{"timestamp": "2026-06-10T21:55:47.905445", "text": "Person #1 on the center | 2 chairs on the center, a car on the center"}
+{"timestamp": "2026-06-10T21:56:07.770505", "text": "Person #1 on the center"}
+{"timestamp": "2026-06-10T21:56:27.536296", "text": "Person #1 on the center; Person #119 on the center | a bed on the center"}
+{"timestamp": "2026-06-10T21:56:47.518632", "text": "Person #1 on the center; Person #126 on the center | 2 beds on the center"}
+{"timestamp": "2026-06-10T21:57:07.605290", "text": "Person #1 on the center; Person #126 on the center; Person #131 on the center | a bed on the center, a chair on the center"}
+{"timestamp": "2026-06-10T21:57:27.422499", "text": "Person #1 on the right side; Person #131 on the center | a chair on the right"}
+{"timestamp": "2026-06-10T21:57:47.534774", "text": "Person #1 on the center; Person #131 on the right side | a chair on the center, a dog on the center"}
+{"timestamp": "2026-06-10T21:58:07.874977", "text": "Person #1 on the center; Person #131 on the center | 2 chairs on the center, a dog on the right, a toilet on the center"}
+{"timestamp": "2026-06-10T21:58:27.869097", "text": "Person #1 on the center; Person #131 on the center | 2 chairs on the center, a dog on the right"}
+{"timestamp": "2026-06-10T21:59:07.712148", "text": "Person #1 on the right side; Person #131 on the center; Person #178 on the center | 2 chairs on the center, 2 beds on the center"}
+{"timestamp": "2026-06-10T21:59:27.762384", "text": "Person #1 on the right side | a bed on the center"}
+{"timestamp": "2026-06-10T21:59:47.916617", "text": "Person #1 on the right side; Person #197 on the right side | a bed on the center, a wine glass on the center"}
+{"timestamp": "2026-06-10T22:00:07.819179", "text": "Person #1 on the right side; Person #197 on the center; Person #204 on the right side | a wine glass on the center, a chair on the left"}
+{"timestamp": "2026-06-10T22:00:27.949059", "text": "Person #1 on the right side | a wine glass on the center, a suitcase on the center"}
+{"timestamp": "2026-06-10T22:00:47.914669", "text": "Person #1 on the center | 2 beds on the center, a refrigerator on the left, a couch on the right"}
+{"timestamp": "2026-06-10T22:01:08.058419", "text": "Person #1 on the center | a bed on the center"}
+{"timestamp": "2026-06-10T22:01:27.967933", "text": "Person #1 on the right side | a chair on the center, a suitcase on the center"}
+{"timestamp": "2026-06-10T22:01:48.081865", "text": "Person #1 on the center"}

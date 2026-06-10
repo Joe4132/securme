@@ -1,0 +1,4 @@
+timestamp,type,description,image_path
+00:01:54,Running,Person #1 is running (velocity: 82.2),
+00:02:19,Fighting,Possible fight: Persons #1 and #7 in close proximity,
+00:02:26,Running,Person #1 is running (velocity: 61.0),
